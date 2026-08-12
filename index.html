@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>...</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      width: 100%;
+      height: 100vh;
+      background: #000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      font-family: Arial, sans-serif;
+    }
+
+    h1 {
+      color: white;
+      font-size: 28px;
+      font-weight: 400;
+      text-align: center;
+      opacity: 0;
+      animation: appear 4s ease forwards,
+                 glow 3s ease-in-out 4s infinite alternate;
+    }
+
+    @keyframes appear {
+      from {
+        opacity: 0;
+        transform: scale(0.96);
+      }
+
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    @keyframes glow {
+      from {
+        text-shadow: 0 0 0px white;
+      }
+
+      to {
+        text-shadow: 0 0 15px white;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Он знает обо всём, что ты делаешь</h1>
+
+</body>
+</html>
